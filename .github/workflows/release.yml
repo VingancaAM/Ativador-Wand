@@ -29,10 +29,6 @@ jobs:
           node-version: 22
           cache: pnpm
           cache-dependency-path: web-panel/pnpm-lock.yaml
-          
-      - name: Extract release notes from changelog
-        shell: pwsh
-        run: ./scripts/get-changelog-section.ps1 -Version $env:RELEASE_VERSION -OutputPath release-notes.md
 
       - name: Build release
         shell: pwsh
